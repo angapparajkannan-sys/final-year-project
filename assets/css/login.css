@@ -1,0 +1,18 @@
+.login-body { min-height: 100vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #4f46e5 100%); padding: 20px; }
+.login-card { width: 100%; max-width: 440px; background: #fff; border-radius: var(--radius-lg); box-shadow: 0 25px 60px rgba(0,0,0,.35); overflow: hidden; }
+.login-header { padding: 32px 32px 22px; text-align: center; background: linear-gradient(135deg, #1e3a8a, #3b5bdb); color: #fff; }
+.login-header .brand-icon { font-size: 36px; margin-bottom: 10px; }
+.login-header h1 { font-size: 20px; font-weight: 700; color: #fff; }
+.login-header p { font-size: 13.5px; opacity: .85; margin-top: 4px; }
+.login-body-form { padding: 28px 32px 32px; }
+.role-selector { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 20px; }
+.role-option { border: 1.5px solid var(--gray-200); border-radius: var(--radius-sm); padding: 12px 6px; text-align: center; cursor: pointer; font-size: 12px; font-weight: 600; color: var(--gray-600); transition: all .15s; user-select: none; }
+.role-option i { display: block; font-size: 18px; margin-bottom: 5px; }
+.role-option:hover { border-color: var(--primary); color: var(--primary); }
+.role-option.active { background: rgba(30,58,138,.06); border-color: var(--primary); color: var(--primary); }
+.pass-wrap { position: relative; }
+.pass-wrap .form-control { padding-right: 44px; }
+.pass-wrap .toggle-pass { position: absolute; right: 6px; top: 50%; transform: translateY(-50%); background: none; border: none; cursor: pointer; color: var(--gray-400); padding: 8px; font-size: 14px; }
+.pass-wrap .toggle-pass:hover { color: var(--gray-700); }
+.login-foot { text-align: center; padding: 14px; font-size: 12.5px; color: var(--gray-500); border-top: 1px solid var(--gray-100); background: var(--gray-50); }
+@media (max-width: 480px) { .login-header, .login-body-form { padding-left: 20px; padding-right: 20px; } }
